@@ -916,7 +916,7 @@ body { background: #fff; }
 .lg-track { display: flex; width: max-content; gap: 18px; animation: lg-scroll 38s linear infinite; }
 .lg-marquee:hover .lg-track { animation-play-state: paused; }
 .lg-item { flex: 0 0 auto; width: 200px; height: 96px; display: grid; place-items: center; padding: 16px 22px; border-radius: 18px; border: 1.5px solid var(--w-line); background: #fff; }
-.lg-item img { max-width: 100%; max-height: 60px; object-fit: contain; filter: grayscale(1); opacity: .75; transition: filter .4s, opacity .4s; }
+.lg-item img { max-width: 100%; max-height: 60px; object-fit: contain; filter: none; opacity: 1; transition: filter .4s, opacity .4s; }
 .lg-item:hover img { filter: none; opacity: 1; }
 @keyframes lg-scroll { to { transform: translateX(calc(-50% - 9px)); } }
 @media (prefers-reduced-motion: reduce) { .lg-track { animation: none; flex-wrap: wrap; width: auto; } }
