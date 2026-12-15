@@ -1,0 +1,6 @@
+includes/config*.php
+!includes/config.sample.php
+data/*.sqlite*
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep
