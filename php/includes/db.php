@@ -90,9 +90,67 @@ function migrate(PDO $pdo): void
     import_main_site_products($pdo);
     use_own_category_images($pdo);
     use_xray_banners($pdo);
+    add_directors($pdo);
+    content_updates_dec_2026($pdo);
 }
 
 /** One-time: replace the stock category photos with the company's own product photos (only if unchanged by admins). */
+/** One-time: new Udyam certificate (2026-27), cropped certificate photos, Fortis logo, Boss Multispeciality Hospital. */
+function content_updates_dec_2026(PDO $pdo): void
+{
+    $flag = 'content_dec_2026_v1';
+    $st = $pdo->prepare('SELECT setting_value FROM settings WHERE setting_key = ?');
+    $st->execute([$flag]);
+    if ($st->fetchColumn()) return;
+    $pdo->prepare('UPDATE certificates SET image = ?, document = ?, description = ?, updated_at = ? WHERE document = ?')->execute([
+        '/images/certificates/udyam-msme-2026.jpg',
+        '/docs/udyam-registration-certificate-2026.pdf',
+        'Registered micro enterprise, classified for 2026-27 — Udyam Registration No. UDYAM-KR-03-0017575, incorporated 10/04/2013.',
+        now(),
+        '/docs/udyam-msme-registration.pdf',
+    ]);
+    // Certificate photos cropped to the certificate itself (no wall or table behind them).
+    foreach (['koda-membership', 'nebula-dealership'] as $cert) {
+        foreach (['certificates', 'gallery'] as $table) {
+            $pdo->prepare("UPDATE $table SET image = ?, updated_at = ? WHERE image = ?")
+                ->execute(["/images/own/cert-$cert-clean.jpg", now(), "/images/own/cert-$cert.jpg"]);
+        }
+    }
+    $pdo->prepare("UPDATE clients SET logo = ?, updated_at = ? WHERE name = 'Fortis Hospital' AND (logo IS NULL OR logo = '')")
+        ->execute(['/images/clients/fortis.svg', now()]);
+    $pdo->prepare("UPDATE clients SET name = 'Narayana Hrudayalaya Hospital', updated_at = ? WHERE name = 'Narayana Health'")->execute([now()]);
+    $pdo->prepare('UPDATE clients SET logo = ?, updated_at = ? WHERE logo = ?')
+        ->execute(['/images/clients/narayana-hrudayalaya.png', now(), '/images/clients/narayana-health.svg']);
+    $name = 'Boss Multispeciality Hospital';
+    $has = $pdo->prepare('SELECT COUNT(*) FROM clients WHERE name = ?');
+    $has->execute([$name]);
+    if (!$has->fetchColumn()) {
+        // sort_order 5 = right after Narayana Hrudayalaya Hospital, the last private hospital
+        $pdo->prepare('INSERT INTO clients (name, client_group, city, logo, sort_order, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)')
+            ->execute([$name, 'Private Hospitals', 'Kamakshipalya, Bangalore', '/images/clients/boss-multispeciality.png', 5, now(), now()]);
+    }
+    $pdo->prepare('INSERT INTO settings (setting_key, setting_value) VALUES (?, ?)')->execute([$flag, now()]);
+}
+
+/** One-time: add the two directors (photos from the company profile) unless already listed. */
+function add_directors(PDO $pdo): void
+{
+    $flag = 'directors_v1';
+    $st = $pdo->prepare('SELECT setting_value FROM settings WHERE setting_key = ?');
+    $st->execute([$flag]);
+    if ($st->fetchColumn()) return;
+    $has = $pdo->prepare('SELECT COUNT(*) FROM leadership WHERE name = ?');
+    $add = $pdo->prepare('INSERT INTO leadership (name, role, image, sort_order, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?)');
+    foreach ([
+        ['Vinod Kumar Jingade', 'Director', '/images/own/director-vinod-kumar-jingade.jpg'],
+        ['Girish V', 'Director', '/images/own/director-girish-v.jpg'],
+    ] as $i => [$name, $role, $img]) {
+        $has->execute([$name]);
+        if (!$has->fetchColumn()) $add->execute([$name, $role, $img, $i, now(), now()]);
+    }
+    $pdo->prepare('INSERT INTO settings (setting_key, setting_value) VALUES (?, ?)')->execute([$flag, now()]);
+}
+
 /** One-time: swap the stock seed banners for the licensed X-ray banners (only rows still on a seed image). */
 function use_xray_banners(PDO $pdo): void
 {

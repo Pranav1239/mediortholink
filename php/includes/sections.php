@@ -218,7 +218,7 @@ function section_why_tabs(): void
     $tabs = [
         ['shield', 'ISO 13485 & MSME Certified', 'Certified by the Government of India for quality and compliance.',
             'Certified Quality, Every Shipment', 'Every implant and instrument we distribute complies with ISO 13485:2012 standards, backed by our Government of India MSME registration.',
-            '/images/own/cert-koda-membership.jpg'],
+            '/images/own/cert-koda-membership-clean.jpg'],
         ['home', 'Yeshwanthpur Distribution Hub', 'Warehousing and rapid fulfilment from Bangalore.',
             'Stocked & Ready in Bangalore', 'Our Yeshwanthpur facility keeps a deep inventory of implants and instruments, so hospitals get what they need without long lead times.',
             '/images/own/office-map-wall-blue.jpg'],

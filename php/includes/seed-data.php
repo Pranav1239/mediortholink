@@ -406,9 +406,10 @@ function seed_clients(): array
         ['Sparsh Hospital', 'Private Hospitals', 'Bangalore', '/images/clients/sparsh-hospital.svg'],
         ['Manipal Hospitals', 'Private Hospitals', 'Bangalore', '/images/clients/manipal-hospitals.svg'],
         ['Trilife Hospital', 'Private Hospitals', 'Bangalore', '/images/clients/trilife-hospital.png'],
-        ['Fortis Hospital', 'Private Hospitals', 'Bangalore', ''],
+        ['Fortis Hospital', 'Private Hospitals', 'Bangalore', '/images/clients/fortis.svg'],
         ['Sagar Hospitals', 'Private Hospitals', 'Bangalore', '/images/clients/sagar-hospitals.png'],
-        ['Narayana Health', 'Private Hospitals', 'Bangalore', '/images/clients/narayana-health.svg'],
+        ['Narayana Hrudayalaya Hospital', 'Private Hospitals', 'Bangalore', '/images/clients/narayana-hrudayalaya.png'],
+        ['Boss Multispeciality Hospital', 'Private Hospitals', 'Kamakshipalya, Bangalore', '/images/clients/boss-multispeciality.png'],
         ['Victoria Hospital', 'Government Institutions', 'Bangalore', ''],
         ['Bowring & Lady Curzon Hospital', 'Government Institutions', 'Bangalore', ''],
         ['Sanjay Gandhi Institute of Trauma & Orthopaedics', 'Government Institutions', 'Bangalore', '/images/clients/sgito.png'],
@@ -433,8 +434,8 @@ function seed_gallery(): array
         ['Award ceremony', 'Awards & Recognition', '/images/own/award-ceremony.jpg', 'MediOrtho Link, Bangalore receiving an industry award on stage.'],
         ['KODA Udyamita Samarambha 2025', 'Awards & Recognition', '/images/own/award-koda-2025.jpg', 'Award from the Karnataka Orthopaedic Distributors Association, Bengaluru 2025.'],
         ['Karnataka recognition award', 'Awards & Recognition', '/images/own/award-karnataka-map.jpg', ''],
-        ['KODA membership certificate', 'Certificates', '/images/own/cert-koda-membership.jpg', ''],
-        ['Nebula Surgical dealership certificate', 'Certificates', '/images/own/cert-nebula-dealership.jpg', ''],
+        ['KODA membership certificate', 'Certificates', '/images/own/cert-koda-membership-clean.jpg', ''],
+        ['Nebula Surgical dealership certificate', 'Certificates', '/images/own/cert-nebula-dealership-clean.jpg', ''],
     ];
 }
 
@@ -443,11 +444,11 @@ function seed_certificates(): array
 {
     return [
         ['ISO 9001:2015 Certified', 'TSN Certification Pvt. Ltd. (EUAS accredited)', 'Quality management system certified for the distribution of orthopaedic implants & surgical instruments. Certificate No. TSNUK38107, valid until 03-01-2027.', '/images/certificates/iso-9001-2015.jpg', '/docs/iso-9001-2015-certificate.pdf'],
-        ['Udyam (MSME) Registration', 'Ministry of MSME, Government of India', 'Registered micro enterprise — Udyam Registration No. UDYAM-KR-03-0017575, incorporated 10/04/2013.', '/images/certificates/udyam-msme.jpg', '/docs/udyam-msme-registration.pdf'],
+        ['Udyam (MSME) Registration', 'Ministry of MSME, Government of India', 'Registered micro enterprise, classified for 2026-27 — Udyam Registration No. UDYAM-KR-03-0017575, incorporated 10/04/2013.', '/images/certificates/udyam-msme-2026.jpg', '/docs/udyam-registration-certificate-2026.pdf'],
         ['Drug Licence (Form 20B & 21B)', 'Drugs Control Department, Government of Karnataka', 'Licensed to stock and sell medical devices from our Yeshwanthpur, Bangalore premises.', '/images/certificates/drug-licence.jpg', '/docs/drug-licence.pdf'],
         ['GST Registration', 'Government of India', 'GSTIN 29BCLPK9548R1ZB — registered under the Karnataka Goods and Services Tax Act, 2017.', '/images/certificates/gst-registration.jpg', '/docs/gst-registration.pdf'],
-        ['Certificate of Membership — KODA 027', 'Karnataka Orthopaedic Distributors Association', 'Valued member of KODA (Reg. No. DRBI/SOR/673/2023-2024), working towards the betterment of healthcare in Karnataka.', '/images/own/cert-koda-membership.jpg', ''],
-        ['Certificate of Dealership', 'Nebula Surgical Pvt. Ltd., Rajkot', 'Official dealer of Nebula orthopaedic implants and instruments for Bengaluru.', '/images/own/cert-nebula-dealership.jpg', ''],
+        ['Certificate of Membership — KODA 027', 'Karnataka Orthopaedic Distributors Association', 'Valued member of KODA (Reg. No. DRBI/SOR/673/2023-2024), working towards the betterment of healthcare in Karnataka.', '/images/own/cert-koda-membership-clean.jpg', ''],
+        ['Certificate of Dealership', 'Nebula Surgical Pvt. Ltd., Rajkot', 'Official dealer of Nebula orthopaedic implants and instruments for Bengaluru.', '/images/own/cert-nebula-dealership-clean.jpg', ''],
     ];
 }
 

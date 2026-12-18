@@ -12,6 +12,45 @@ require __DIR__ . '/includes/header.php';
 ?>
 <div class="pgx abx">
 
+  <!-- Directors -->
+  <?php if ($leadership): ?>
+  <section class="dr" id="directors">
+    <div class="sh-container">
+      <div class="dr-head">
+        <?php section_eyebrow('Our Leadership'); ?>
+        <h2 class="pg-aboutTitle">Our Directors</h2>
+      </div>
+      <div class="dr-grid">
+        <?php foreach ($leadership as $person): ?>
+          <figure class="dr-card">
+            <img src="<?= e(u($person['image'] ?: '/images/logo.png')) ?>" width="1358" height="788" loading="lazy" alt="<?= e($person['name'] . ', ' . $person['role']) ?>">
+            <figcaption><strong><?= e($person['name']) ?></strong><span><?= e($person['role']) ?></span></figcaption>
+          </figure>
+        <?php endforeach; ?>
+      </div>
+      <div class="dr-profile">
+        <img class="dr-profile-cover" src="<?= e(u('/images/own/company-profile-cover.jpg')) ?>" width="453" height="640" loading="lazy" alt="Cover of the Medi Ortho Link company profile">
+        <div class="dr-profile-copy">
+          <small>Company Profile</small>
+          <h3>Get to know Medi Ortho Link</h3>
+          <p>Our story, product range, hospitals we serve and certificates, all in one 12-page brochure. Handy for tenders and vendor registration.</p>
+          <ul>
+            <li>Company history</li>
+            <li>Product range</li>
+            <li>Customers</li>
+            <li>Certificates</li>
+          </ul>
+        </div>
+        <div class="dr-profile-get">
+          <a href="<?= e(u('/docs/medi-ortho-link-company-profile.pdf')) ?>" download="Medi-Ortho-Link-Company-Profile.pdf" class="x-btn x-btn--dark"><?= icon('download', 16) ?> Download Profile</a>
+          <a href="<?= e(u('/docs/medi-ortho-link-company-profile.pdf')) ?>" target="_blank" rel="noopener" class="x-btn abx-dl"><?= icon('document', 16) ?> Open Profile</a>
+          <span>PDF, 12 pages, 6.6 MB</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <?php endif; ?>
+
   <!-- Intro + office video -->
   <section class="abx-intro">
     <div class="sh-container abx-intro-grid">
@@ -24,6 +63,7 @@ require __DIR__ . '/includes/header.php';
         <blockquote class="abx-quote">&ldquo;Connecting Excellence in Orthopedic Implants and Surgical Goods&rdquo;</blockquote>
         <div class="abx-actions">
           <a href="<?= e(u('/services')) ?>" class="x-btn x-btn--dark">Explore Products <span aria-hidden="true">&rarr;</span></a>
+          <a href="<?= e(u('/docs/medi-ortho-link-company-profile.pdf')) ?>" download="Medi-Ortho-Link-Company-Profile.pdf" class="x-btn abx-dl"><?= icon('download', 16) ?> Download Profile</a>
           <a href="<?= e(tel_href($s['officePhone'])) ?>" class="abx-call">
             <span class="abx-call-ico"><?= icon('phone', 18) ?></span>
             <span><small>Call us 24/7</small><strong><?= e($s['officePhone']) ?></strong></span>
@@ -98,8 +138,8 @@ require __DIR__ . '/includes/header.php';
           <img src="<?= e(u('/images/own/award-koda-2025.jpg')) ?>" alt="KODA award 2025" loading="lazy">
           <span><strong>KODA Award 2025</strong><small>Karnataka Orthopaedic Distributors Association</small></span>
         </a>
-        <a href="<?= e(u('/images/own/cert-koda-membership.jpg')) ?>" data-lightbox="awards" data-caption="KODA membership certificate" class="abx-rec-card">
-          <img src="<?= e(u('/images/own/cert-koda-membership.jpg')) ?>" alt="KODA membership certificate" loading="lazy">
+        <a href="<?= e(u('/images/own/cert-koda-membership-clean.jpg')) ?>" data-lightbox="awards" data-caption="KODA membership certificate" class="abx-rec-card">
+          <img src="<?= e(u('/images/own/cert-koda-membership-clean.jpg')) ?>" alt="KODA membership certificate" loading="lazy">
           <span><strong>KODA Member No. 027</strong><small>Certificate of membership</small></span>
         </a>
       </div>
@@ -107,32 +147,6 @@ require __DIR__ . '/includes/header.php';
   </section>
 
   <?php section_core_values(); ?>
-
-  <?php if ($leadership): ?>
-  <section class="pg-expertSection">
-    <div class="sh-container">
-      <div class="pg-expertWrapper">
-        <div class="pg-expertTop">
-          <?php section_eyebrow('Our Leadership'); ?>
-          <h2 class="pg-aboutTitle">Meet the Team</h2>
-        </div>
-        <div class="pg-doctorsLists">
-          <?php foreach ($leadership as $person): ?>
-            <div class="pg-expertCard">
-              <div class="pg-overflowExpert">
-                <img src="<?= e(u($person['image'] ?: '/images/logo.png')) ?>" width="612" height="720" loading="lazy" alt="<?= e($person['name']) ?>" class="pg-expertImage">
-              </div>
-              <div class="pg-cardContentWrap" style="cursor: default">
-                <p class="pg-expertDesignation"><?= e($person['role']) ?></p>
-                <p class="pg-expertName"><?= e($person['name']) ?></p>
-              </div>
-            </div>
-          <?php endforeach; ?>
-        </div>
-      </div>
-    </div>
-  </section>
-  <?php endif; ?>
 
 </div>
 <?php require __DIR__ . '/includes/footer.php'; ?>

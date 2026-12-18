@@ -16,6 +16,25 @@ ErrorDocument 404 /404.php
   # Block internal folders
   RewriteRule ^(includes|data)(/|$) - [F,L]
 
+  # Test address used before launch: /new/... -> /...
+  RewriteRule ^new(?:/(.*))?$ /$1 [R=301,L,NE]
+
+  # Links from the previous website (now under /old)
+  RewriteRule ^about-us/?$ /about [R=301,L]
+  RewriteRule ^certificate/?$ /certificates [R=301,L]
+  RewriteRule ^contactus/?$ /contact [R=301,L]
+  RewriteRule ^blog-details/(.+?)/?$ /blogs/$1 [R=301,L]
+  RewriteRule ^products/joints/?$ /services?category=Joint\%20Replacements [R=301,L,NE]
+  RewriteRule ^products/(spine|arthoscopy)/?$ /services?category=Spine\%20\%26\%20Arthroscopy [R=301,L,NE]
+  RewriteRule ^products/(truma|external-fixator|foot-and-hand|maxilofacial|pelvic)/?$ /services?category=Trauma\%20\%26\%20Fixation [R=301,L,NE]
+  RewriteRule ^products/surgical-instruments/?$ /services?category=Instruments\%20\%26\%20Tools [R=301,L,NE]
+  RewriteRule ^products(/.*)?$ /services [R=301,L]
+  RewriteRule ^product-details/(.+?)/?$ /services/$1 [R=301,L]
+  RewriteRule ^product-details/?$ /services [R=301,L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{DOCUMENT_ROOT}/old/assets/$1 -f
+  RewriteRule ^assets/(.+)$ /old/assets/$1 [R=302,L]
+
   # Strip .php from old/typed URLs: /about.php -> /about
   RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
   RewriteCond %{REQUEST_URI} !^/(admin|api)/ [NC]
