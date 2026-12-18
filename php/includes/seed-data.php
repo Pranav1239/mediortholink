@@ -11,7 +11,7 @@ function seed_products(): array
     'name' => 'ProTitan™ Total Hip Replacement System',
     'category' => 'Joint Replacements',
     'material' => 'Titanium Alloy (Ti-6Al-4V) & CoCrMo',
-    'certification' => 'ISO 13485 & Govt. MSME Certified',
+    'certification' => 'ISO 9001:2015 & MSME Certified Distributor',
     'image' => '/images/698c43ed432314ea73136553_Card_Image.webp',
     'summary' => 'High-precision modular femoral heads and porous-coated stems for enhanced osseointegration and long-term joint stability.',
     'specs' => 
@@ -31,7 +31,7 @@ function seed_products(): array
     'name' => 'FlexiLock™ Biconcave Knee Implant Set',
     'category' => 'Joint Replacements',
     'material' => 'Cobalt-Chrome & Highly Crosslinked Polyethylene',
-    'certification' => 'ISO 13485 & Govt. Approved',
+    'certification' => 'ISO 9001:2015 & MSME Certified Distributor',
     'image' => '/images/698c8190d729cfa8619f96cf_download_2.webp',
     'summary' => 'Anatomically contoured total knee joint replacement engineered for optimal articulation kinematic performance.',
     'specs' => 
@@ -50,7 +50,7 @@ function seed_products(): array
     'name' => 'VeloPlate™ Titanium Trauma Locking System',
     'category' => 'Trauma & Fixation',
     'material' => 'Medical Grade Ti-6Al-4V Grade 5',
-    'certification' => 'ISO 13485 & Govt. MSME Certified',
+    'certification' => 'ISO 9001:2015 & MSME Certified Distributor',
     'image' => '/images/698c8238c6804b943f934e98_Card_Image_3.webp',
     'summary' => 'Low-profile anatomical locking compression plates and self-tapping screws for complex distal & proximal fracture fixation.',
     'specs' => 
@@ -69,7 +69,7 @@ function seed_products(): array
     'name' => 'VerteGuard™ Pedicle Screw & Spinal Rod System',
     'category' => 'Spine & Arthroscopy',
     'material' => 'Titanium & PEEK (Polyether Ether Ketone)',
-    'certification' => 'ISO 13485 Certified',
+    'certification' => 'ISO 9001:2015 & MSME Certified Distributor',
     'image' => '/images/698c8275ddd097906e5f0ebc_Card_Image_4.webp',
     'summary' => 'Dynamic polyaxial spinal pedicle screws and interbody cages designed for multi-level lumbar & thoracic stabilization.',
     'specs' => 
@@ -88,7 +88,7 @@ function seed_products(): array
     'name' => 'UltraCut™ High-Torque Surgical Power Tool Set',
     'category' => 'Instruments & Tools',
     'material' => 'Autoclavable 316L Stainless Steel & Aluminum',
-    'certification' => 'ISO 13485 & Govt. Approved',
+    'certification' => 'ISO 9001:2015 & MSME Certified Distributor',
     'image' => '/images/698c81b6e95d89b9e26989dc_Card_Image_1.webp',
     'summary' => 'Heavy-duty autoclavable battery-powered surgical drill and sagittal saw system for orthopaedic operating suites.',
     'specs' => 
@@ -107,7 +107,7 @@ function seed_products(): array
     'name' => 'EndoJoint™ Arthroscopy Anchors & Cannulas',
     'category' => 'Spine & Arthroscopy',
     'material' => 'PEEK & Biocomposite Polymer',
-    'certification' => 'ISO 13485 Certified',
+    'certification' => 'ISO 9001:2015 & MSME Certified Distributor',
     'image' => '/images/698c82a83074d76d7d745c04_download_7.webp',
     'summary' => 'Knotless suture anchors and fluid management cannulas for shoulder rotator cuff and knee ACL ligament reconstruction.',
     'specs' => 
@@ -145,7 +145,7 @@ function seed_products(): array
     'name' => 'OptiFix™ External Ring Fixator System',
     'category' => 'Trauma & Fixation',
     'material' => 'Carbon Fiber & Stainless Steel',
-    'certification' => 'ISO 13485 Certified',
+    'certification' => 'ISO 9001:2015 & MSME Certified Distributor',
     'image' => '/images/698c81e8ff1f0106581b1d49_Card_Image_2.webp',
     'summary' => 'Radiolucent carbon fiber circular rings and threaded rods for complex open fractures, deformity correction, and limb lengthening.',
     'specs' => 
@@ -171,7 +171,7 @@ function site_faqs(): array
   1 => 
   array (
     'q' => 'What certifications does MediOrtho Link hold?',
-    'a' => 'We are certified by the Government of India with ISO 13485:2012 & MSME Registration, ensuring all orthopaedic implants and surgical goods meet international global quality standards.',
+    'a' => 'We are certified by the Government of India with ISO 9001:2015 & MSME Registration, ensuring all orthopaedic implants and surgical goods meet international global quality standards.',
   ),
   2 => 
   array (
@@ -186,7 +186,7 @@ function site_faqs(): array
   4 => 
   array (
     'q' => 'What are MediOrtho Link’s core principles?',
-    'a' => 'Our business is built on 3 core principles: 1. Compliance (ISO 13485:2012 adherence), 2. Quality Assurance (stringent quality norms and thorough checks), and 3. Commitment (collaboration and innovation in orthopedic care).',
+    'a' => 'Our business is built on 3 core principles: 1. Compliance (ISO 9001:2015 adherence), 2. Quality Assurance (stringent quality norms and thorough checks), and 3. Commitment (collaboration and innovation in orthopedic care).',
   ),
 );
 }
@@ -194,10 +194,10 @@ function site_faqs(): array
 function default_settings(): array
 {
     return [
-        'brandBio' => 'MediOrtho Link is a renowned distributor of orthopaedic implants and surgical goods, founded in 2013 in Bangalore. Certified by the Government of India with ISO 13485:2012 and MSME registration, we connect healthcare professionals with exceptional orthopaedic implants and surgical goods, fostering excellence in patient care.',
+        'brandBio' => 'MediOrtho Link is a renowned distributor of orthopaedic implants and surgical goods, founded in 2013 in Bangalore. Certified by the Government of India with ISO 9001:2015 and MSME registration, we connect healthcare professionals with exceptional orthopaedic implants and surgical goods, fostering excellence in patient care.',
         'addressLine1' => 'No. 18, 1st Floor, 1st Main Road, Gokul 1st Stage, 3rd Phase',
         'addressLine2' => 'Yeshwanthpur, Bangalore, Karnataka - 560022',
-        'certificationText' => 'ISO 13485:2012 & MSME, Govt. of India Certified',
+        'certificationText' => 'ISO 9001:2015 & MSME, Govt. of India Certified',
         'officePhone' => '+91 98451 64422',
         'salesPhone' => '+91 94830 64422',
         'email' => 'mediortholink4@gmail.com',
@@ -219,7 +219,7 @@ function seed_blogs(): array
 <h2>Our Certifications</h2>
 <ul>
 <li>Certified by the Government of India</li>
-<li>ISO 13485:2012 Registered</li>
+<li>ISO 9001:2015 Registered</li>
 <li>MSME Registered</li>
 </ul>
 <p>Our head office is situated in Bangalore, serving healthcare professionals with global-quality orthopaedic implants and surgical goods.</p>",
@@ -233,7 +233,7 @@ function seed_blogs(): array
 function seed_banners(): array
 {
     return [
-        ['Govt. ISO 13485:2012 & MSME Certified', 'Orthopaedic Implants & Surgical Goods', 'Global-quality joint, trauma and spine implants distributed from Bangalore to hospitals across India since 2013.', '/images/banners/hip-replacement-xray.jpg', '65% 50%', 'Request Implants', '/appointment'],
+        ['Govt. ISO 9001:2015 & MSME Certified', 'Orthopaedic Implants & Surgical Goods', 'Global-quality joint, trauma and spine implants distributed from Bangalore to hospitals across India since 2013.', '/images/banners/hip-replacement-xray.jpg', '65% 50%', 'Request Implants', '/appointment'],
         ['Trauma & Fixation', 'Precision Built for Faster Recovery', 'Locking plates, interlocking nails and external fixators engineered for confident fracture management.', '/images/banners/trauma-plate-xray.jpg', '65% 50%', 'Explore Trauma Range', '/services'],
         ['Surgeon Partnerships', 'Clinical Insight, Tangible Implants', 'We work side by side with orthopaedic surgeons and academicians to source exactly what the OT needs.', '/images/banners/tibial-nail-xray.jpg', '65% 50%', 'Partner With Us', '/contact'],
         ['Hand, Wrist & Small Bone', 'Bringing Life Back To Your Bones', 'Specialised small-fragment systems and surgical instruments, delivered direct to the operating theatre.', '/images/banners/wrist-plate-xray.jpg', '65% 50%', 'View Products', '/services'],

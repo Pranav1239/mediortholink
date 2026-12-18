@@ -12,7 +12,7 @@ require __DIR__ . '/includes/header.php';
     <div class="sp-header sp-headerTight">
       <span class="sp-eyebrow">PRODUCT &amp; IMPLANT INQUIRY</span>
       <h1 class="sp-title sp-titleSmall">Request Implants &amp; <span class="sp-accent">Surgical Goods</span></h1>
-      <p class="sp-lede sp-ledeSmall">MediOrtho Link Bangalore &bull; Certified by Govt. of India (ISO 13485:2012 &amp; MSME). Partnering with orthopedic surgeons, hospitals, and academicians across India.</p>
+      <p class="sp-lede sp-ledeSmall">MediOrtho Link Bangalore &bull; Certified by Govt. of India (ISO 9001:2015 &amp; MSME). Partnering with orthopedic surgeons, hospitals, and academicians across India.</p>
     </div>
 
     <div class="sp-card">

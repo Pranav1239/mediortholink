@@ -92,9 +92,32 @@ function migrate(PDO $pdo): void
     use_xray_banners($pdo);
     add_directors($pdo);
     content_updates_dec_2026($pdo);
+    correct_iso_standard($pdo);
 }
 
 /** One-time: replace the stock category photos with the company's own product photos (only if unchanged by admins). */
+/** One-time: the company holds ISO 9001:2015 (TSNUK38107), not ISO 13485. Corrects stored text. */
+function correct_iso_standard(PDO $pdo): void
+{
+    $flag = 'iso_9001_v1';
+    $st = $pdo->prepare('SELECT setting_value FROM settings WHERE setting_key = ?');
+    $st->execute([$flag]);
+    if ($st->fetchColumn()) return;
+    $pdo->exec("UPDATE products SET certification = 'ISO 9001:2015 & MSME Certified Distributor' WHERE certification LIKE '%ISO 13485%'");
+    foreach ([
+        'products' => ['summary', 'specs'],
+        'blogs' => ['title', 'excerpt', 'content'],
+        'faqs' => ['question', 'answer'],
+        'banners' => ['kicker', 'title', 'subtitle'],
+        'settings' => ['setting_value'],
+    ] as $table => $columns) {
+        foreach ($columns as $c) {
+            $pdo->exec("UPDATE $table SET $c = REPLACE(REPLACE($c, '13485:2012', '9001:2015'), '13485', '9001:2015') WHERE $c LIKE '%13485%'");
+        }
+    }
+    $pdo->prepare('INSERT INTO settings (setting_key, setting_value) VALUES (?, ?)')->execute([$flag, now()]);
+}
+
 /** One-time: new Udyam certificate (2026-27), cropped certificate photos, Fortis logo, Boss Multispeciality Hospital. */
 function content_updates_dec_2026(PDO $pdo): void
 {
@@ -216,7 +239,7 @@ function import_main_site_products(PDO $pdo): void
     foreach (main_site_products() as $i => $p) {
         $exists->execute([$p['slug']]);
         if ($exists->fetchColumn()) continue;
-        $ins->execute([$p['slug'], $p['sku'], $p['name'], $p['category'], $p['subcategory'], 'ISO 13485 & MSME Certified Distributor',
+        $ins->execute([$p['slug'], $p['sku'], $p['name'], $p['category'], $p['subcategory'], 'ISO 9001:2015 & MSME Certified Distributor',
             $p['image'], $p['brochure'], $p['summary'], '[]', -100 + $i, $now, $now]);
     }
     $pdo->prepare('INSERT INTO settings (setting_key, setting_value) VALUES (?, ?)')->execute([$flag, $now]);

@@ -67,7 +67,7 @@ require __DIR__ . '/includes/header.php';
           <dl class="cp-facts">
             <?php if (!empty($s['businessHours'])): ?><div><dt>Hours</dt><dd><?= e($s['businessHours']) ?></dd></div><?php endif; ?>
             <div><dt>Email</dt><dd><?= implode('<br>', array_map('e', array_filter([$s['email'], $s['secondaryEmail'] ?? '']))) ?></dd></div>
-            <div><dt>Certified</dt><dd>ISO 13485:2012 &amp; MSME &middot; Govt. of India</dd></div>
+            <div><dt>Certified</dt><dd>ISO 9001:2015 &amp; MSME &middot; Govt. of India</dd></div>
           </dl>
         </div>
       </aside>

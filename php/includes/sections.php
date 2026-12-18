@@ -11,7 +11,7 @@ function section_eyebrow(string $text, string $prefix = 'pg'): void
 function section_core_values(): void
 {
     $coreValues = [
-        ['1. Compliance', 'Every implant and instrument we distribute complies with ISO 13485:2012 international standards.', '/images/698c8ac434c62ed3717bf9f5_Frame_1.webp', 'Compliance'],
+        ['1. Compliance', 'Every implant and instrument we distribute is handled under our ISO 9001:2015 certified quality system.', '/images/698c8ac434c62ed3717bf9f5_Frame_1.webp', 'Compliance'],
         ['2. Quality Assurance', 'Stringent quality norms and thorough checks ensure every product meets global surgical standards.', '/images/698c8cddef506d391c6c44f8_Frame_2.webp', 'Quality Assurance'],
         ['3. Commitment', 'We are committed to collaboration and innovation, partnering closely with surgeons and hospitals.', '/images/698c8d2eb5cb37dc80f8d041_Frame_3.webp', 'Commitment'],
     ]; ?>
@@ -66,8 +66,8 @@ function section_excellence(string $image): void
           <div class="pg-aboutDesignCardsGrid">
             <div class="pg-aboutDesignCardRow">
               <div class="pg-aboutDesignCard pg-aboutDesignCardBlue">
-                <h3 class="pg-aboutDesignCardTitle">ISO 13485:2012 &amp; MSME Certified</h3>
-                <p class="pg-aboutDesignCardDesc">Certified by the Government of India with ISO 13485:2012 and MSME registration, ensuring maximum surgical precision and international safety standards.</p>
+                <h3 class="pg-aboutDesignCardTitle">ISO 9001:2015 &amp; MSME Certified</h3>
+                <p class="pg-aboutDesignCardDesc">Certified by the Government of India with ISO 9001:2015 and MSME registration, ensuring maximum surgical precision and international safety standards.</p>
               </div>
               <div class="pg-aboutDesignCard pg-aboutDesignCardGray">
                 <h3 class="pg-aboutDesignCardTitle">Yeshwanthpur, Bangalore Hub</h3>
@@ -123,8 +123,8 @@ function section_process_steps(): void
             ['Clinical Case Consultation', 'Surgeon Collaboration', 'Custom Equipment Sourcing'],
             '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /><path d="M14 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2" />'],
         ['02', 'ISO & MSME Quality Assured Selection', 'Global Quality & Certified Procurement',
-            'Sourced and managed at our facility in Yeshwanthpur, Bangalore, ensuring full compliance with ISO 13485:2012 standards and Government of India MSME registration.',
-            ['ISO 13485:2012 & MSME Certified', 'Yeshwanthpur, Bangalore', 'Global Implant Standards'],
+            'Sourced and managed at our facility in Yeshwanthpur, Bangalore, under our ISO 9001:2015 certified quality system and Government of India MSME registration.',
+            ['ISO 9001:2015 & MSME Certified', 'Yeshwanthpur, Bangalore', 'Global Implant Standards'],
             '<path d="M4.8 2.3A.3.3 0 0 0 4.5 2.6V5A4 4 0 0 0 8 9h12a2 2 0 0 0 2-2V4.5a.5.5 0 0 0-.5-.5H4.8z" /><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" /><circle cx="12" cy="14" r="3" /><path d="M12 17v4" /><path d="M8 21h8" />'],
         ['03', 'Subcontinent Network & Support', 'Swift Distribution & Technical Expertise',
             'Our dedicated sales and technical team delivers orthopaedic implants and surgical goods across the Indian subcontinent with exceptional customer service.',
@@ -216,8 +216,8 @@ function pill(string $text, string $extra = ''): string
 function section_why_tabs(): void
 {
     $tabs = [
-        ['shield', 'ISO 13485 & MSME Certified', 'Certified by the Government of India for quality and compliance.',
-            'Certified Quality, Every Shipment', 'Every implant and instrument we distribute complies with ISO 13485:2012 standards, backed by our Government of India MSME registration.',
+        ['shield', 'ISO 9001:2015 & MSME Certified', 'Certified by the Government of India for quality and compliance.',
+            'Certified Quality, Every Shipment', 'Every implant and instrument we distribute is handled under our ISO 9001:2015 certified quality system, backed by our Government of India MSME registration.',
             '/images/own/cert-koda-membership-clean.jpg'],
         ['home', 'Yeshwanthpur Distribution Hub', 'Warehousing and rapid fulfilment from Bangalore.',
             'Stocked & Ready in Bangalore', 'Our Yeshwanthpur facility keeps a deep inventory of implants and instruments, so hospitals get what they need without long lead times.',

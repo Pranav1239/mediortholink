@@ -15,7 +15,7 @@ foreach (showcase_categories() as $c) $megaInfo[$c['name']] = $c;
 $megaCats = array_map(static fn($g) => $g + ['image' => $megaInfo[$g['category']]['image'] ?? '', 'count' => $megaInfo[$g['category']]['count'] ?? 0, 'tagline' => $megaInfo[$g['category']]['tagline'] ?? ''], $categoryMenu);
 usort($megaCats, static fn($a, $b) => ($megaInfo[$a['category']]['order'] ?? 999) <=> ($megaInfo[$b['category']]['order'] ?? 999));
 $title = isset($pageTitle) && $pageTitle ? $pageTitle . ' | MediOrtho Link' : 'MediOrtho Link - Distributors of Orthopaedic Implants & Surgical Goods';
-$description = $pageDescription ?? 'MediOrtho Link, founded in 2013 in Bangalore, is a Govt. of India certified (ISO 13485:2012 & MSME) distributor of orthopaedic implants & surgical goods in Yeshwanthpur, Bangalore.';
+$description = $pageDescription ?? 'MediOrtho Link, founded in 2013 in Bangalore, is a Govt. of India certified (ISO 9001:2015 & MSME) distributor of orthopaedic implants & surgical goods in Yeshwanthpur, Bangalore.';
 
 $isActive = static function (string $href) use ($path): bool {
     if ($href === '/') return $path === '/';
@@ -124,7 +124,7 @@ window.SITE_BASE = <?= json_encode(base_path()) ?>;
               <?php endforeach; ?>
             </div>
             <div class="mm-foot">
-              <span>ISO 13485 &amp; MSME certified &middot; shipped from Bangalore</span>
+              <span>ISO 9001:2015 &amp; MSME certified &middot; shipped from Bangalore</span>
               <a href="<?= e(u('/services')) ?>" class="mm-all">View Full Catalogue <span aria-hidden="true">&rarr;</span></a>
             </div>
           </div>
@@ -186,7 +186,7 @@ window.SITE_BASE = <?= json_encode(base_path()) ?>;
           <p class="nav-drawerCardTitle">MediOrtho Link HQ</p>
           <p class="nav-drawerCardBody">
             Yeshwanthpur, Bangalore, Karnataka<br>
-            Govt. ISO 13485:2012 &amp; MSME Certified Distributors
+            Govt. ISO 9001:2015 &amp; MSME Certified Distributors
           </p>
         </div>
         <a href="<?= e(tel_href($officePhone)) ?>" class="nav-drawerCall">

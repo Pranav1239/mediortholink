@@ -8,7 +8,7 @@ if (!$product) not_found();
 
 $catHref = catalog_url($product['category']);
 $trustPoints = [
-    ['🛡️', 'ISO 13485:2012 Certified Manufacturing'],
+    ['🛡️', 'ISO 9001:2015 Certified Distributor'],
     ['🚚', 'Fulfilled from Yeshwanthpur, Bangalore'],
     ['⚙️', 'Precision Engineered & Quality Tested'],
     ['📋', 'Technical Documentation on Request'],

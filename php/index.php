@@ -75,7 +75,7 @@ require __DIR__ . '/includes/header.php';
 <section class="hz" data-hz>
   <div class="sh-container hz-grid">
     <div class="hz-copy">
-      <?= pill('Govt. ISO 13485 & MSME Certified') ?>
+      <?= pill('Govt. ISO 9001:2015 & MSME Certified') ?>
       <h2 class="hz-title"><span class="hz-line"><span>Engineered</span></span> <span class="hz-line"><span>for Better</span></span> <span class="hz-line hz-accent"><span>Recovery.</span></span></h2>
       <p class="hz-sub">MediOrtho Link supplies a complete range of orthopaedic implants and surgical goods &mdash; from trauma plates and nailing systems to joint, spine and arthroscopy solutions &mdash; to hospitals across India since 2013.</p>
       <div class="hz-actions">
@@ -84,7 +84,7 @@ require __DIR__ . '/includes/header.php';
       </div>
       <div class="hz-trust">
         <div class="hz-badges" aria-label="Certifications">
-          <span class="hz-badge"><b>ISO</b><small>13485</small></span>
+          <span class="hz-badge"><b>ISO</b><small>9001</small></span>
           <span class="hz-badge"><b>MSME</b><small>Regd.</small></span>
           <span class="hz-badge"><b>GOVT</b><small>of India</small></span>
           <span class="hz-badge"><b>2013</b><small>Est.</small></span>
@@ -173,13 +173,13 @@ require __DIR__ . '/includes/header.php';
         <span class="ab-badge-n">2013</span>
         <span class="ab-badge-l">Serving Indian<br>hospitals since</span>
       </div>
-      <div class="ab-chip"><?= icon('shield', 18, '#0ea5e9') ?><span><strong>ISO 13485:2012</strong><small>&amp; MSME Certified</small></span></div>
+      <div class="ab-chip"><?= icon('shield', 18, '#0ea5e9') ?><span><strong>ISO 9001:2015</strong><small>&amp; MSME Certified</small></span></div>
     </div>
 
     <div class="ab-copy">
       <?= pill('Welcome to MediOrtho Link') ?>
       <h2 class="ab-title">Connecting surgeons with implants they can <span class="pg-accent">trust.</span></h2>
-      <p class="ab-text">Founded in 2013 in Bangalore, MediOrtho Link is a Government of India certified distributor of orthopaedic implants &amp; surgical goods. From our Yeshwanthpur facility we supply hospitals and surgeons with products that meet ISO 13485:2012 standards &mdash; on time, every case.</p>
+      <p class="ab-text">Founded in 2013 in Bangalore, MediOrtho Link is a Government of India certified distributor of orthopaedic implants &amp; surgical goods. From our Yeshwanthpur facility we supply hospitals and surgeons under an ISO 9001:2015 certified quality system &mdash; on time, every case.</p>
 
       <div class="ab-points">
         <div class="ab-point">
